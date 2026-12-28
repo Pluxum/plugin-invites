@@ -1,0 +1,25 @@
+{
+	"messages": {
+		"invites.title": "Códigos de convite",
+		"invites.about": "Crie e gira códigos de convite para registo.",
+		"invites.login": "Inicie sessão para gerir códigos de convite.",
+		"invites.empty": "Ainda não existem códigos de convite",
+		"invites.optional_notice": "O registo exclusivo por convite está desativado; novos utilizadores ainda podem registar-se sem código.",
+		"invites.field_required": "Código de convite",
+		"invites.field_optional": "Código de convite (opcional)",
+		"invites.note_label": "Nota",
+		"invites.note_placeholder": "ex.: Primeiros utilizadores",
+		"invites.max_uses": "Máx. utilizações",
+		"invites.expire_days": "Validade em dias (0 = nunca)",
+		"invites.create": "Gerar código",
+		"invites.copy_link": "Copiar ligação de registo",
+		"invites.copied": "Ligação copiada",
+		"invites.revoke": "Revogar",
+		"invites.revoke_confirm": "Revogar este código de convite? As contas existentes não serão afetadas.",
+		"invites.status_active": "Ativo",
+		"invites.status_used": "Esgotado",
+		"invites.status_expired": "Expirado",
+		"invites.status_revoked": "Revogado",
+		"invites.expires_prefix": "Expira"
+	}
+}

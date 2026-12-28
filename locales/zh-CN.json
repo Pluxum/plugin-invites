@@ -1,0 +1,25 @@
+{
+	"messages": {
+		"invites.title": "邀请码",
+		"invites.about": "生成并管理注册邀请码。",
+		"invites.login": "登录后可管理邀请码。",
+		"invites.empty": "还没有创建邀请码",
+		"invites.optional_notice": "当前未开启“强制邀请码注册”，访客仍可直接注册；在后台模块设置中可随时切换。",
+		"invites.field_required": "邀请码",
+		"invites.field_optional": "邀请码（选填）",
+		"invites.note_label": "备注",
+		"invites.note_placeholder": "例如：内测朋友",
+		"invites.max_uses": "可用次数",
+		"invites.expire_days": "有效天数（0 为永久）",
+		"invites.create": "生成邀请码",
+		"invites.copy_link": "复制注册链接",
+		"invites.copied": "已复制链接",
+		"invites.revoke": "吊销",
+		"invites.revoke_confirm": "确定吊销这个邀请码吗？已注册用户不受影响。",
+		"invites.status_active": "有效",
+		"invites.status_used": "已用完",
+		"invites.status_expired": "已过期",
+		"invites.status_revoked": "已吊销",
+		"invites.expires_prefix": "到期"
+	}
+}

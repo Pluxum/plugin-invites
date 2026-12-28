@@ -1,0 +1,25 @@
+{
+	"messages": {
+		"invites.title": "Invite codes",
+		"invites.about": "Create and manage registration invite codes.",
+		"invites.login": "Sign in to manage invite codes.",
+		"invites.empty": "No invite codes yet",
+		"invites.optional_notice": "Invite-only registration is currently off; visitors can still sign up without a code.",
+		"invites.field_required": "Invite code",
+		"invites.field_optional": "Invite code (optional)",
+		"invites.note_label": "Note",
+		"invites.note_placeholder": "e.g. Early testers",
+		"invites.max_uses": "Max uses",
+		"invites.expire_days": "Expires in days (0 = never)",
+		"invites.create": "Create invite code",
+		"invites.copy_link": "Copy registration link",
+		"invites.copied": "Link copied",
+		"invites.revoke": "Revoke",
+		"invites.revoke_confirm": "Revoke this invite code? Existing accounts are unaffected.",
+		"invites.status_active": "Active",
+		"invites.status_used": "Used up",
+		"invites.status_expired": "Expired",
+		"invites.status_revoked": "Revoked",
+		"invites.expires_prefix": "Expires"
+	}
+}
